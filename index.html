@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        
+        
+        <h1>RED SOCIAL SIMPLE</h1>
+        <h2>Que estas pensando?</h2>
+        <form id="postForm" onsubmit="event.preventDefault(); postData()">
+            <label for="posttitle">Titulo: </label><br>
+            <input type="text" id="posttitle" required><br>
+            <label for="postbody">Descripcion</label>
+            <textarea type="text" id="postbody" required placeholder="Escribe lo que piensas..."></textarea><br>
+            <button type="submit">Enviar</button>
+        </form>
+    
+        <ul id="postlist"></ul>
+        
+        
+    </div>
+
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
